@@ -1,0 +1,31 @@
+
+
+API KEYS ==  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
+
+
+
+
+
+##expected inputs and outputs
+
+
+#positive
+
+Customer: Hi, I just received my order today. The packaging was great and the product works perfectly.
+Agent: Wonderful! Glad to hear you’re happy with the purchase. Do you need help with anything else?
+Customer: No, that’s all. Thank you for the excellent service!
+
+
+#neutral
+
+Customer: I’d like to know the delivery time for my order placed yesterday.
+Agent: Sure, let me check. It is expected to arrive within 3 business days.
+Customer: Okay, thanks.
+
+    
+#negetive  
+
+Customer: Hi, I was trying to book a slot yesterday but the payment failed.
+Agent: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.

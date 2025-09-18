@@ -1,0 +1,136 @@
+Transcript,Summary,Sentiment
+,Could not summarize,Unknown
+,Could not summarize,Unknown
+,Could not summarize,Unknown
+"Hi, I was trying to book a slot yesterday but the payment failed.",Customer attempted to book a slot but payment failed the previous day.,Negative
+"Hi, I just received my order today. The packaging was great and the product works perfectly.",The customer received their order and was satisfied with the packaging and the product's performance.,Positive
+"Hi, I was trying to book a slot yesterday but the payment failed.",The customer was unable to book a slot due to a payment failure the previous day.,Negative
+"Hi, I was trying to book a slot yesterday but the payment failed.",The customer attempted to book a slot but experienced a payment failure the previous day.,Negative
+"Hi, I just received my order today. The packaging was great and the product works perfectly.",The customer received their order and is satisfied with the packaging and product functionality.,Positive
+"Hi, I just received my order today. The packaging was great and the product works perfectly.",The customer received their order and is satisfied with the packaging and the product's performance.,Positive
+"Customer: I’d like to know the delivery time for my order placed yesterday.
+",The customer inquired about the delivery time for their order placed the previous day.,Neutral
+"Hi, I was trying to book a slot yesterday but the payment failed.",The customer attempted to book a slot but experienced a payment failure the previous day.,Negative
+"Hi, I was trying to book a slot yesterday but the payment failed.",The customer attempted to book a slot but experienced a payment failure the previous day.,Negative
+"Hi, I was trying to book a slot yesterday but the payment failed.",The customer attempted to book a slot but experienced a payment failure the previous day.,Negative
+"Hi, I just received my order today. The packaging was great and the product works perfectly.",The customer received their order and was satisfied with the packaging and the product's performance.,Positive
+"Hi, I just received my order today. The packaging was great and the product works perfectly.",The customer received their order and is satisfied with the packaging and product performance.,Positive
+"Hi, I just received my order today. The packaging was great and the product works perfectly.",The customer received their order and was satisfied with the packaging and the product's performance.,Positive
+"Hi, I just received my order today. The packaging was great and the product works perfectly.",The customer received their order and was satisfied with the packaging and the product's functionality.,Positive
+"Hi, I just received my order today. The packaging was great and the product works perfectly.",The customer received their order and was satisfied with the packaging and the product's performance.,Positive
+,Could not summarize,Unknown
+,Could not summarize,Unknown
+"t: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.","The customer reported that money was deducted but they didn't receive a confirmation, and the agent offered to process a refund immediately.",Negative
+"t: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.",The customer reported that money was deducted from their account but they didn't receive a confirmation. The agent checked and processed a refund immediately.,Negative
+"t: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.",The customer reported an issue with a transaction where money was deducted but no confirmation was received. The agent offered to process a refund immediately.,Negative
+"t: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.",The customer reported an issue with a transaction where money was deducted but no confirmation was received. The agent offered to process a refund immediately.,Negative
+"t: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.","The customer reported that money was deducted but they didn't receive a confirmation, and the agent offered to process a refund.",Negative
+"t: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.",The customer reported an issue with a transaction where money was deducted but no confirmation was received. The agent offered to process a refund immediately.,Negative
+"t: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.",The customer reported that money was deducted from their account but they didn't receive a confirmation. The agent checked and processed a refund immediately.,Negative
+"Customer: Hi, I just received my order today. The packaging was great and the product works perfectly.
+Agent: Wonderful! Glad to hear you’re happy with the purchase. Do you need help with anything else?
+Customer: No, that’s all. Thank you for the excellent service!","The customer received their order and was satisfied with the packaging and product, and thanked the agent for the excellent service.",Positive
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed.
+Agent: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.
+","The customer experienced a payment failure while booking a slot, but the money was deducted. The agent offered to process a refund. The issue was resolved with the agent's assistance.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed.
+Agent: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.
+","The customer experienced a payment failure while booking a slot, and the agent processed a refund after confirming the deduction.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed.
+Agent: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.
+","The customer experienced a failed payment while booking a slot, and the agent processed a refund after confirming the deduction.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed.
+Agent: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.
+","The customer experienced a failed payment while trying to book a slot, and the agent processed a refund after confirming the deduction.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed.
+Agent: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.
+","The customer experienced a failed payment while booking a slot, and the agent processed a refund after verifying the issue.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed.
+Agent: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.
+","The customer experienced a failed payment while trying to book a slot, and the agent processed a refund after confirming the deduction.",Negative
+"Customer: Hi, I just received my order today. The packaging was great and the product works perfectly.
+Agent: Wonderful! Glad to hear you’re happy with the purchase. Do you need help with anything else?
+Customer: No, that’s all. Thank you for the excellent service!","The customer received their order and was satisfied with the packaging and product, and thanked the agent for the excellent service.",Positive
+"Customer: I’d like to know the delivery time for my order placed yesterday.
+Agent: Sure, let me check. It is expected to arrive within 3 business days.
+Customer: Okay, thanks.",The customer inquired about the delivery time for their order placed the previous day and was informed it would arrive within 3 business days.,Neutral
+"#Customer: I’d like to know the delivery time for my order placed yesterday.
+#Agent: Sure, let me check. It is expected to arrive within 3 business days.
+#Customer: Okay, thanks.",The customer inquired about the delivery time for their order placed the previous day and was informed that it would arrive within 3 business days.,Neutral
+"# Customer: Hi, I just received my order today. The packaging was great and the product works perfectly.
+#Agent: Wonderful! Glad to hear you’re happy with the purchase. Do you need help with anything else?
+#Customer: No, that’s all. Thank you for the excellent service!","The customer received their order and was satisfied with the packaging and product, thanking the agent for excellent service.",Positive
+#positive,Could not summarize,Unknown
+"#Customer: Hi, I just received my order today. The packaging was great and the product works perfectly.
+#Agent: Wonderful! Glad to hear you’re happy with the purchase. Do you need help with anything else?
+#Customer: , that’s all. Thank you for the excellent service!","The customer received their order and was satisfied with the packaging and product, and thanked the agent for the excellent service.",Positive
+"#Customer: Hi, I just received my order today. The packaging was great and the product works perfectly.
+#Agent: Wonderful! Glad to hear you’re happy with the purchase. Do you need help with anything else?
+#Customer: No, that’s all. Thank you for the excellent service!","The customer received their order and was satisfied with the packaging and product, and thanked the agent for the excellent service.",Positive
+"#Customer: Hi, I just received my order today. The packaging was great and the product works perfectly.
+#Agent: Wonderful! Glad to hear you’re happy with the purchase. Do you need help with anything else?
+#Customer: No, that’s all. Thank you for the excellent service!","The customer received their order and was satisfied with the packaging and product, and thanked the agent for excellent service.",Positive
+"Customer: Hi, I just received my order today. The packaging was great and the product works perfectly.
+Agent: Wonderful! Glad to hear you’re happy with the purchase. Do you need help with anything else?
+Customer: No, that’s all. Thank you for the excellent service!","The customer received their order and is satisfied with the packaging and product, and thanks the agent for excellent service.",Positive
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed.
+Agent: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.
+","The customer experienced a payment failure while booking a slot, and the agent processed a refund after confirming the deduction.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed.
+Agent: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.
+","The customer experienced a payment failure while booking a slot, but the money was deducted. The agent offered to process a refund. The issue was resolved.",Negative
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed.
+Agent: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.
+","The customer experienced a failed payment while booking a slot, and the agent processed a refund after confirming the deduction.",Negative
+"Customer: Hi, I just received my order today. The packaging was great and the product works perfectly.
+Agent: Wonderful! Glad to hear you’re happy with the purchase. Do you need help with anything else?
+Customer: No, that’s all. Thank you for the excellent service!","The customer received their order and was satisfied with the packaging and product, and expressed gratitude for the excellent service.",Positive
+"Customer: I’d like to know the delivery time for my order placed yesterday.
+Agent: Sure, let me check. It is expected to arrive within 3 business days.
+Customer: Okay, thanks.","The customer inquired about the delivery time for their order placed the previous day, and the agent provided an estimated delivery time of 3 business days.",Neutral
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed.
+Agent: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.","The customer experienced a payment failure while booking a slot, but the money was deducted. The agent offered to process a refund. The issue was resolved.",Negative
+"Customer: Hi, I just received my order today. The packaging was great and the product works perfectly.
+Agent: Wonderful! Glad to hear you’re happy with the purchase. Do you need help with anything else?
+Customer: No, that’s all. Thank you for the excellent service!","The customer received their order and was satisfied with the packaging and product, and thanked the agent for the excellent service.",Positive
+"Customer: I’d like to know the delivery time for my order placed yesterday.
+Agent: Sure, let me check. It is expected to arrive within 3 business days.
+Customer: Okay, thanks.","The customer inquired about the delivery time for their order placed the previous day, and the agent provided an expected delivery time of 3 business days.",Neutral
+"Customer: Hi, I was trying to book a slot yesterday but the payment failed.
+Agent: Sorry to hear that. Can you confirm if the money was deducted?
+Customer: Yes, the money was deducted but I didn’t get a confirmation.
+Agent: I’ll check and process a refund immediately.","The customer experienced a failed payment while booking a slot, and the agent processed a refund.",Negative
